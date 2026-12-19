@@ -1,0 +1,17 @@
+# Build output
+bin/
+obj/
+publish/
+
+# IDE / editor
+.vs/
+*.user
+*.suo
+.idea/
+
+# Misc
+*.log
+*.tmp
+TestResults/
+
+.vscode/
